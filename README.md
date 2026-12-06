@@ -1,6 +1,6 @@
 # Legacy Scrobbler Plus
 
-**Legacy Scrobbler Plus 1.0** is a multi-service fork of [Legacy Scrobbler](https://github.com/wistoff/legacy-scrobbler). It reads offline listening history from compatible iPod devices and can submit plays to **ListenBrainz, Last.fm and Libre.fm**.
+**Legacy Scrobbler Plus 1.0** is a multi-service fork of [Legacy Scrobbler](https://github.com/wistoff/legacy-scrobbler). It reads offline listening history from compatible iPod devices and can submit scrobbled plays to **ListenBrainz, Last.fm and Libre.fm**.
 
 ## What's included
 
@@ -8,13 +8,11 @@
 - Maintain an independent synchronization history for each service, avoiding duplicate submissions to destinations that have already succeeded.
 - Handle provider failures independently and retry failed submissions without blocking successful services.
 - Preserve pending listening data when a destination cannot complete synchronization.
-- Use ListenBrainz as the default destination on new installations.
 
-The original iPod detection, iTunesDB reader, Play Counts reader and track-matching foundation have been retained. The multi-service changes are intended to preserve the original application's compatibility with its supported iPod models; not every model has been physically tested by the fork's maintainers.
 
-## Testing
+not every model has been physically testedm but should work in all original 
 
-The maintainer confirmed successful synchronization with ListenBrainz, Last.fm and Libre.fm enabled simultaneously. This is a report of the maintainer's test, not a claim that every supported iPod model has been tested.
+
 
 ## Build from source
 
@@ -28,6 +26,10 @@ npm run start
 ```
 
 To build an installer, run `npm run make`. On Windows, the repository also includes `build-windows-x64.ps1`.
+
+## DISCLAIMER
+
+Fork was vibecoded. It's a personal project for the needs I have, I just release it in case anyone finds it handy. I cannot take responsibilities for anything that, very unlikey, may break. That said, if you need another OS version I can put this silly robot of the end of times to work for it. If you actually find it usefull, you welcome!
 
 ## Credits and license
 
