@@ -1,0 +1,40 @@
+{
+  "name": "legacy-scrobbler-plus",
+  "productName": "Legacy Scrobbler Plus",
+  "version": "1.0.0",
+  "description": "A multi-service fork of Legacy Scrobbler for syncing offline iPod plays to ListenBrainz, Last.fm and Libre.fm.",
+  "main": ".vite/build/main.cjs",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "publish": "electron-forge release",
+    "test": "node --test",
+    "lint": "standard",
+    "lint-fix": "standard --fix"
+  },
+  "keywords": [],
+  "author": "Kjell Wistoff",
+  "license": "GPL-3.0-only",
+  "devDependencies": {
+    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/maker-deb": "^8.0.1",
+    "@electron-forge/maker-dmg": "^8.0.1",
+    "@electron-forge/maker-rpm": "^8.0.1",
+    "@electron-forge/maker-squirrel": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/plugin-vite": "^8.0.1",
+    "@reforged/maker-appimage": "^6.0.0",
+    "@vitejs/plugin-vue": "^6.0.10",
+    "electron": "^43.8.0",
+    "standard": "^17.1.2",
+    "vite": "^8.3.4"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "vue": "^3.5.0"
+  }
+}
